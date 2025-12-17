@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# System
+.Trash/
+Library/
+
+# Power BI temp files
+*.tmp
