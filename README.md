@@ -1,35 +1,40 @@
 # Power BI Sales Analytics Dashboard
 
-## 📌 Project Overview
-This project presents an end-to-end Power BI sales analytics solution using a 2024–2025 sales dataset. The goal is to transform raw transactional data into interactive dashboards that support business decision-making.
+## Project Overview
+This project demonstrates an end-to-end Power BI sales analytics solution using a real-world sales dataset. The goal of this project is to analyze sales performance, profit trends, customer behavior, and regional insights through an interactive and user-friendly dashboard.
 
-## 🎯 Objectives
-- Analyze overall sales and profit performance
-- Identify top-performing products and customers
-- Perform geographic and payment mode analysis
-- Apply DAX for advanced calculations and time intelligence
-- Design interactive and optimized Power BI dashboards
+## Objectives
+- Build a clean and optimized data model using fact and dimension tables
+- Apply Power Query transformations for data preparation
+- Create meaningful DAX measures for business insights
+- Design an interactive dashboard with KPIs, filters, and visual storytelling
+- Optimize report performance using Power BI best practices
 
-## 🛠 Tools & Technologies
+## Tools & Technologies
 - Power BI Desktop
-- Power Query
-- DAX
-- Data Modeling (Star Schema)
+- Power Query Editor
+- DAX (Data Analysis Expressions)
+- Git & GitHub
 
-## 📊 Dashboard Features
-- KPI Overview (Sales, Profit, Profit Margin, Quantity)
-- Product & Customer Analysis (Top-N, Contribution)
-- Geographic & Payment Mode Analysis
-- Drillthrough, Tooltips, Synced Slicers
-- Performance Optimization using Performance Analyzer
+## Project Structure
+PowerBI-Sales-Analytics-Dashboard/
+│
+├── Dashboard/ → Power BI (.pbix) file
+├── Dataset/ → Raw and cleaned CSV files
+├── Screenshots/ → Dashboard and model screenshots
+├── README.md → Project documentation
 
 
-## 🚀 How to Use
-1. Download the `.pbix` file
-2. Open in Power BI Desktop
-3. Refresh data if required
+## Key Features
+- Sales, Profit, and Quantity KPIs
+- Top-N product and category analysis
+- Profit margin % with conditional formatting
+- Region and customer-level performance insights
+- Interactive slicers and filters
 
-## 📌 Author
-**Qaleel Sha Backer**  
-B.Tech CSE (Data Science & ML)  
-Aspiring Data Analyst
+## Outcome
+This project showcases practical Power BI skills required for Data Analyst and Business Intelligence roles, including data modeling, DAX calculations, and dashboard design.
+
+---
+
+⭐ If you found this project useful, feel free to star the repository!
